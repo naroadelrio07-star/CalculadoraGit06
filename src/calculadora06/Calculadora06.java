@@ -5,6 +5,8 @@ package calculadora06;
  * Esta clase implementa una calculadora básica con operaciones matemáticas simples
  * 
  * @author Naroa del Río
+ * @version 1.1
+ * @since 2026
  */
 public class Calculadora06 {
 	
