@@ -1,5 +1,11 @@
 package calculadora06;
-
+/**
+ * Clase Calculadora06.
+ * 
+ * Esta clase implementa una calculadora básica con operaciones matemáticas simples
+ * 
+ * @author Naroa del Río
+ */
 public class Calculadora06 {
 	
 	public int sumar(int a, int b) {
